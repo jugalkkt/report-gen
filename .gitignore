@@ -1,0 +1,7 @@
+.env
+.env.example
+frontend/.env.local
+backend/.env
+.claude/
+mvp-plan.md 
+ui-plan.md
